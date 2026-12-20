@@ -2,7 +2,7 @@
 
 Страница заявки №853933 глазами покупателя: что происходит с заказом, что подобрано, сколько стоит, что делать дальше и где скачать счёт.
 
-- **Демо:** https://dinmuhammad05.github.io/buyer-cabinet/
+- **Демо:** https://buyer.topkan.uz/
 - **Репозиторий:** https://github.com/dinmuhammad05/buyer-cabinet
 - Демо-состояния переключаются панелью сверху или параметром `?state=`: `received`, `matching`, `clarification`, `offer` (по умолчанию — соответствует учебным данным), `payment-check`, `packing`, `shipped`, `completed`.
 
@@ -90,6 +90,8 @@ npm run preview    # просмотр собранной версии
 1. Создать публичный репозиторий на GitHub и запушить ветку `main`.
 2. В репозитории: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 3. Workflow `.github/workflows/deploy.yml` на каждый push в `main` ставит зависимости, гоняет тесты, собирает `dist/` и публикует. Ссылка появится во вкладке **Actions** и в **Settings → Pages**.
+
+Свой домен: CNAME-запись `buyer` → `dinmuhammad05.github.io.` у DNS-провайдера и тот же домен в **Settings → Pages → Custom domain** (+ Enforce HTTPS).
 
 `base: './'` в `vite.config.ts` делает сборку независимой от пути, поэтому `dist/` можно без изменений выложить и на Vercel/Netlify/любой статический хостинг.
 
